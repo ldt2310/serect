@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e5f1df"><meta name="description" content="Một khu vườn cổ tích nhỏ dành riêng cho Châu.">
+  <title>Happy Birthday, Châu ✿</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <section id="birthdayOpening" aria-label="Món quà sinh nhật">
+    <canvas id="galaxyCanvas" aria-hidden="true"></canvas>
+    <div class="galaxy-intro" id="galaxyIntro"><p class="eyebrow">A LITTLE UNIVERSE FOR YOU</p><h1>Một điều ước đang chờ…</h1><p>Chạm nhẹ vào màn hình để khám phá món quà nhé.</p></div>
+    <div class="cake-controls hidden" id="cakeControls">
+      <p class="cake-caption">Một chiếc bánh nhỏ được kết từ bụi sao</p>
+      <button class="galaxy-button" id="lightCandlesBtn" type="button">Thắp nến ✧</button>
+      <h2 class="birthday-title hidden" id="birthdayGreeting">Chúc mừng sinh nhật, Châu!</h2>
+      <p class="birthday-wish hidden" id="birthdayWish">Mong tuổi mới của bạn luôn dịu dàng, rực rỡ và đầy những điều bất ngờ.</p>
+      <button class="galaxy-button hidden" id="blowCandlesBtn" type="button">Ước một điều và thổi nến</button>
+    </div>
+    <p class="opening-hint" id="openingHint">CHẠM VÀO MÀN HÌNH ĐỂ BẮT ĐẦU ✦</p>
+  </section>
+
+  <main id="garden">
+    <section class="portal-scene" id="portalScene">
+      <div class="portal-copy"><span class="eyebrow">BEYOND THE STARS</span><h1>Một khu vườn bí mật<br><em>đang đợi bạn.</em></h1><p>Những hạt sáng đang tìm đường trở về với cánh cửa.</p></div>
+      <div class="portal-stage" id="portalStage">
+        <canvas id="portalCanvas" aria-hidden="true"></canvas>
+        <div class="door-frame"><div class="door-glow"></div><div class="door door-left"><span class="door-leaf">✿</span><i></i></div><div class="door door-right"><span class="door-leaf">❀</span><i></i></div><div class="door-handle left-handle"></div><div class="door-handle right-handle"></div></div>
+      </div>
+      <button class="primary-button" id="openPortalBtn" type="button">Mở cửa khu vườn ✧</button>
+      <p class="portal-hint">Chạm vào cánh cửa để bước vào nhé</p>
+    </section>
+
+    <div id="gardenContent" class="garden-content">
+      <section class="garden-hero" id="home"><div class="hero-copy"><span class="eyebrow">WELCOME TO YOUR SECRET GARDEN</span><h1>Khu vườn nhỏ<br><em>dành riêng cho Châu.</em></h1><p>Ở đây có nắng dịu, những cánh hoa, vài kỷ niệm xinh xắn và thật nhiều điều tốt đẹp đang chờ bạn.</p><a class="hero-link" href="#memories">Khám phá những kỷ niệm <span>↓</span></a></div><div class="scroll-cue">A LITTLE WORLD MADE FOR YOU</div></section>
+      <section class="section welcome-section"><p class="section-label">A GARDEN FULL OF YOU</p><h2>Khu vườn của Châu</h2><p class="section-intro">Có những người khiến thế giới quanh mình trở nên tươi sáng hơn. Mong rằng bạn luôn nhìn thấy vẻ đẹp của chính mình, kể cả trong những ngày bình thường nhất.</p><div class="welcome-note"><span>☼</span><p>Hãy cứ lớn lên theo cách bạn muốn, đi đến nơi bạn mơ ước và đừng quên dành cho bản thân thật nhiều dịu dàng.</p></div></section>
+      <section class="section memories-section" id="memories"><p class="section-label">LITTLE MOMENTS, FOREVER</p><h2>Những mảnh ghép kỷ niệm</h2><p class="section-intro">Mỗi bức ảnh là một chiếc lá nhỏ được giữ lại trong khu vườn này.</p><div class="memory-grid">
+        <article class="memory-card"><div class="memory-photo"><img src="images/photo1.jpg" alt="Kỷ niệm thứ nhất" loading="lazy"><span>✿</span></div><p>Một khoảnh khắc thật đẹp</p></article>
+        <article class="memory-card"><div class="memory-photo"><img src="images/photo2.jpg" alt="Kỷ niệm thứ hai" loading="lazy"><span>❀</span></div><p>Một ngày đáng nhớ</p></article>
+        <article class="memory-card"><div class="memory-photo"><img src="images/photo3.jpg" alt="Kỷ niệm thứ ba" loading="lazy"><span>🦋</span></div><p>Một nụ cười thật xinh</p></article>
+      </div></section>
+      <section class="birthday-letter"><div class="letter-flower">✿</div><p class="section-label">A LITTLE WISH FOR YOU</p><h2>Chúc tuổi mới của bạn<br><em>nở rộ như một khu vườn.</em></h2><p>Chúc Châu luôn có đủ can đảm để theo đuổi những điều mình yêu, đủ bình yên để tận hưởng những điều giản dị và luôn gặp được những người khiến hành trình của bạn thêm ấm áp.</p><div class="signature">Gửi bạn, với thật nhiều thương mến ✧</div></section>
+      <section class="wish-section" id="wish"><div class="wish-card" id="wishCard"><span class="section-label">A WISH FOR A NEW CHAPTER</span><h2>Điều ước tuổi mới ✿</h2><p class="wish-question">Tuổi mới, bạn mong điều gì nhất?</p><p class="wish-description">Hãy viết xuống một điều bạn muốn thực hiện, một ước mơ hoặc một lời nhắn gửi đến chính mình nhé.</p>
+        <form id="wishForm"><label class="sr-only" for="wishInput">Điều ước của bạn</label><textarea id="wishInput" maxlength="500" placeholder="Điều ước của mình trong tuổi mới là…" required></textarea><div class="wish-meta"><span id="wishCount">0/500</span></div><button class="primary-button wish-submit" type="submit">Gửi điều ước vào vũ trụ ✧</button></form>
+        <p class="wish-footnote">Một điều ước nhỏ, một khởi đầu mới.</p></div>
+        <article class="wish-postcard hidden" id="wishPostcard"><div class="postcard-stars">✦　✧　✦</div><p class="section-label">YOUR WISH IS SET FREE</p><h2>Một điều ước đã được gửi đi.</h2><p id="wishResult"></p><span class="postcard-sign">Mong điều tốt đẹp sẽ tìm đến bạn ✿</span><button class="text-button" id="writeAgainBtn" type="button">Viết một điều ước khác</button></article>
+      </section>
+      <footer>MADE WITH A LITTLE MAGIC · HAPPY BIRTHDAY, CHÂU ✿</footer>
+    </div>
+  </main>
+</body></html>
